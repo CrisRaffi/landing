@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Cristian Raffi Cunha | Tecnologia, Infraestrutura e Desenvolvimento
+    </title>
+    <meta
+      name="description"
+      content="Portfólio profissional de Cristian Raffi Cunha. Experiência em tecnologia da informação, infraestrutura, desenvolvimento de sistemas e coordenação técnica no Jornal A Hora do Sul e Rádio Pelotense."
+    />
+    <meta name="author" content="Cristian Raffi Cunha" />
+    <meta
+      property="og:title"
+      content="Cristian Raffi Cunha | Tecnologia, Infraestrutura e Desenvolvimento"
+    />
+    <meta
+      property="og:description"
+      content="Portfólio profissional de Cristian Raffi Cunha. Experiência em tecnologia da informação, infraestrutura, desenvolvimento de sistemas e coordenação técnica."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cristiancunha.dev" />
+    <meta name="theme-color" content="#0B0D12" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <nav class="nav container" id="nav">
+        <a href="#" class="nav-logo" aria-label="Página inicial">CRC</a>
+        <ul class="nav-menu" id="nav-menu">
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#atuacao" class="nav-link">Atuação Atual</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#competencias" class="nav-link">Competências</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="nav-btn theme-toggle"
+            id="theme-toggle"
+            aria-label="Alternar tema"
+          >
+            <span class="sr-only">Alternar tema claro/escuro</span>
+            <svg
+              class="icon icon-sun"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="5" />
+              <path
+                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"
+              />
+            </svg>
+            <svg
+              class="icon icon-moon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79" />
+            </svg>
+          </button>
+          <button
+            class="nav-btn nav-toggle"
+            id="nav-toggle"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="sr-only">Menu de navegação</span>
+            <span class="hamburger"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge"
+              >Tecnologia · Infraestrutura · Inovação</span
+            >
+            <h1 class="hero-title">Cristian Raffi Cunha</h1>
+            <p class="hero-subtitle">
+              Conectando tecnologia, infraestrutura e inovação.
+            </p>
+            <p class="hero-description">
+              Profissional de tecnologia com experiência em infraestrutura de
+              TI, redes, desenvolvimento de soluções e coordenação técnica.
+              Atualmente atuando na gestão tecnológica e operacional do Jornal A
+              Hora do Sul e da Rádio Pelotense.
+            </p>
+            <div class="hero-cta">
+              <a href="#experiencia" class="btn btn-primary"
+                >Conheça minha trajetória</a
+              >
+              <a href="#contato" class="btn btn-outline">Entre em contato</a>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-role"
+                >Coordenador Técnico — Jornal A Hora do Sul | Rádio
+                Pelotense</span
+              >
+              <div class="hero-social">
+                <a
+                  href="https://www.linkedin.com/in/cristian-raffi-cunha/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="LinkedIn"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.784 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-avatar-placeholder" aria-label="Foto profissional">
+              <div class="avatar-ring"></div>
+              <img
+                src="https://media.licdn.com/dms/image/v2/D4D03AQG_JhuyvDg4vw/profile-displayphoto-crop_800_800/B4DZkWKPsVIgAM-/0/1757013409707?e=1799280000&v=beta&t=b4MY7t-DT7tQmLUCbyLPu6nqOHec3XmFRrtixom2PBo"
+                alt="Foto profissional de Cristian Raffi Cunha"
+                class="avatar-foto"
+                loading="lazy"
+              />
+              <div class="tech-glow"></div>
+            </div>
+            <div class="hero-network">
+              <div class="node"></div>
+              <div class="node"></div>
+              <div class="node"></div>
+              <div class="node"></div>
+              <div class="node"></div>
+              <div class="node"></div>
+              <div class="line line-1"></div>
+              <div class="line line-2"></div>
+              <div class="line line-3"></div>
+              <div class="line line-4"></div>
+              <div class="line line-5"></div>
+              <div class="line line-6"></div>
+              <div class="line line-7"></div>
+              <div class="line line-8"></div>
+              <div class="line line-9"></div>
+              <div class="line line-10"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sobre" id="sobre">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Sobre mim</h2>
+            <p class="section-intro">
+              Trajetória profissional e atuação em tecnologia da informação.
+            </p>
+          </div>
+          <div class="sobre-grid">
+            <div class="sobre-text">
+              <p>
+                Profissional de tecnologia com atuação em infraestrutura de TI,
+                administração de redes e desenvolvimento de soluções. Minha
+                experiência engloba desde a manutenção de ambientes tecnológicos
+                até a criação de ferramentas internas que apoiam a operação do
+                dia a dia.
+              </p>
+              <p>
+                Atualmente coordeno as atividades técnicas e tecnológicas do
+                Jornal A Hora do Sul e da Rádio Pelotense, um ambiente que
+                integra jornalismo, radiodifusão e operações digitais. Meu foco
+                está na organização de demandas técnicas, gestão de recursos
+                tecnológicos e suporte aos diferentes setores da empresa.
+              </p>
+              <p>
+                Tenho interesse por inovação e automação de processos, buscando
+                sempre soluções práticas que resolvam problemas reais com
+                eficiência e clareza.
+              </p>
+              <ul class="sobre-destaques">
+                <li>
+                  <span class="destaque-dot"></span> Infraestrutura de TI e
+                  administração de redes
+                </li>
+                <li>
+                  <span class="destaque-dot"></span> Desenvolvimento de sistemas
+                  e ferramentas internas
+                </li>
+                <li>
+                  <span class="destaque-dot"></span> Gestão de ambientes
+                  tecnológicos
+                </li>
+                <li>
+                  <span class="destaque-dot"></span> Resolução de problemas
+                  técnicos
+                </li>
+                <li>
+                  <span class="destaque-dot"></span> Coordenação de operações e
+                  equipes técnicas
+                </li>
+                <li>
+                  <span class="destaque-dot"></span> Inovação e automação de
+                  processos
+                </li>
+              </ul>
+            </div>
+            <div class="sobre-stats">
+              <div class="stat-card">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">anos de experiência em TI</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">áreas de atuação técnica</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="9">0</span>
+                <span class="stat-label">projetos atuais</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experiencias" id="experiencias">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Minhas Experiências</h2>
+            <p class="section-intro">
+              Trajetória profissional em tecnologia, infraestrutura e operações.
+            </p>
+          </div>
+          <div class="marquee-wrapper">
+            <div class="marquee-track" id="marquee-experiencias"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section atuacao" id="atuacao">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Atuação atual</h2>
+            <p class="section-intro">
+              Coordenação Técnica — Jornal A Hora do Sul
+            </p>
+          </div>
+          <div class="atuacao-card">
+            <div class="atuacao-badge">Destaque</div>
+            <div class="atuacao-empresa">
+              <span class="empresa-label">Empresa</span>
+              <h3 class="empresa-nome">Jornal A Hora do Sul</h3>
+            </div>
+            <div class="atuacao-cargo">
+              <span class="cargo-label">Cargo</span>
+              <span class="cargo-valor">Coordenador Técnico</span>
+            </div>
+            <p class="atuacao-descricao">
+              Atuação na coordenação das atividades técnicas e tecnológicas de
+              um ambiente que integra jornalismo, radiodifusão e operações
+              digitais.
+            </p>
+            <div class="atuacao-areas">
+              <div class="area-card">
+                <h4 class="area-titulo">Infraestrutura e Redes</h4>
+                <ul class="area-lista">
+                  <li>Administração de infraestrutura de TI</li>
+                  <li>Gerenciamento de redes e conectividade</li>
+                  <li>Manutenção de servidores e equipamentos</li>
+                  <li>Monitoramento e disponibilidade dos ambientes</li>
+                </ul>
+              </div>
+              <div class="area-card">
+                <h4 class="area-titulo">Sistemas e Desenvolvimento</h4>
+                <ul class="area-lista">
+                  <li>Desenvolvimento de ferramentas internas</li>
+                  <li>Automação de processos operacionais</li>
+                  <li>
+                    Criação de soluções para necessidades específicas da empresa
+                  </li>
+                  <li>Integração de sistemas e tecnologias</li>
+                </ul>
+              </div>
+              <div class="area-card">
+                <h4 class="area-titulo">Rádio e Transmissão</h4>
+                <ul class="area-lista">
+                  <li>Suporte à infraestrutura técnica de radiodifusão</li>
+                  <li>Operações de áudio e vídeo</li>
+                  <li>Sistemas de transmissão e streaming</li>
+                  <li>Suporte técnico aos estúdios e operações ao vivo</li>
+                </ul>
+              </div>
+              <div class="area-card">
+                <h4 class="area-titulo">Coordenação Técnica</h4>
+                <ul class="area-lista">
+                  <li>Organização e acompanhamento das demandas técnicas</li>
+                  <li>Gestão de recursos tecnológicos</li>
+                  <li>Identificação e resolução de problemas</li>
+                  <li>Apoio aos diferentes setores da empresa</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projetos" id="projetos">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Projetos atuais</h2>
+            <p class="section-intro">
+              Soluções criadas para atender demandas técnicas e operacionais.
+            </p>
+          </div>
+          <div class="carousel-container reveal">
+            <button
+              class="carousel-btn carousel-prev"
+              id="carousel-prev"
+              aria-label="Projeto anterior"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <div class="carousel-track" id="carousel-track">
+              <!-- Projetos injetados via JavaScript -->
+            </div>
+            <button
+              class="carousel-btn carousel-next"
+              id="carousel-next"
+              aria-label="Próximo projeto"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+          <div class="carousel-dots" id="carousel-dots"></div>
+          <p class="projetos-note" id="projetos-note" style="display: none">
+            Links e demonstrações dos projetos não preenchidos. Insira os dados
+            em js/script.js quando disponíveis.
+          </p>
+        </div>
+      </section>
+
+      <section class="section competencias" id="competencias">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Competências técnicas</h2>
+            <p class="section-intro">
+              Conhecimentos organizados por categoria.
+            </p>
+          </div>
+          <div class="competencias-vertical" id="competencias-grid">
+            <div class="competencias-lista">
+              <div class="competencias-bloco">
+                <h4 class="categoria-titulo">Infraestrutura e Redes</h4>
+                <div
+                  class="competencias-wrapper"
+                  id="competencias-wrapper-infra"
+                >
+                  <div
+                    class="competencias-track"
+                    id="competencias-track-infra"
+                  ></div>
+                </div>
+              </div>
+              <div class="competencias-bloco">
+                <h4 class="categoria-titulo">Desenvolvimento e Automação</h4>
+                <div class="competencias-wrapper" id="competencias-wrapper-dev">
+                  <div
+                    class="competencias-track"
+                    id="competencias-track-dev"
+                  ></div>
+                </div>
+              </div>
+              <div class="competencias-bloco">
+                <h4 class="categoria-titulo">
+                  Tecnologias, Operações e Gestão
+                </h4>
+                <div class="competencias-wrapper" id="competencias-wrapper-ops">
+                  <div
+                    class="competencias-track"
+                    id="competencias-track-ops"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contato" id="contato">
+        <div class="container contato-grid">
+          <div class="contato-texto">
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p class="contato-subtitle">
+              Sobre tecnologia, infraestrutura e novos projetos.
+            </p>
+            <div class="contato-contato">
+              <div class="contato-item">
+                <span class="contato-rotulo">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/cristian-raffi-cunha/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contato-valor"
+                  >linkedin.com/in/cristian-raffi-cunha</a
+                >
+              </div>
+              <div class="contato-item">
+                <span class="contato-rotulo">E-mail</span>
+                <a href="mailto:" class="contato-valor" id="contato-email"
+                  >seu-email@exemplo.com</a
+                >
+              </div>
+              <div class="contato-item">
+                <span class="contato-rotulo">GitHub</span>
+                <a
+                  href="#"
+                  class="contato-valor"
+                  id="contato-github"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >seu-usuario</a
+                >
+              </div>
+            </div>
+            <a
+              href="mailto:"
+              class="btn btn-primary contato-btn"
+              id="contato-btn-email"
+              >Enviar e-mail</a
+            >
+          </div>
+          <div class="contato-form-wrap">
+            <form class="contato-form" id="contato-form" novalidate>
+              <div class="form-group">
+                <label for="form-nome">Nome</label>
+                <input
+                  type="text"
+                  id="form-nome"
+                  name="nome"
+                  placeholder="Seu nome"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="form-email">E-mail</label>
+                <input
+                  type="email"
+                  id="form-email"
+                  name="email"
+                  placeholder="seu@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="form-mensagem">Mensagem</label>
+                <textarea
+                  id="form-mensagem"
+                  name="mensagem"
+                  rows="5"
+                  placeholder="Como posso ajudar?"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-enviar">
+                Enviar mensagem
+              </button>
+              <p class="form-msg" id="form-msg" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-copy">
+          &copy; <span id="ano-atual"></span> Cristian Raffi Cunha. Todos os
+          direitos reservados.
+        </div>
+        <div class="footer-social">
+          <a
+            href="https://www.linkedin.com/in/cristian-raffi-cunha/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            aria-label="LinkedIn"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <button class="btn-top" id="btn-top" aria-label="Voltar ao topo">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <polyline points="18 6 12 12 6 6" />
+      </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
