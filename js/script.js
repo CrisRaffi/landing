@@ -221,13 +221,9 @@
   };
 
   // -------------------------------------------------------------------------
-  // Configuração EmailJS (preencha com seus dados em https://www.emailjs.com/)
+  // Configuração Formspree (preencha com seu endpoint em https://formspree.io/)
   // -------------------------------------------------------------------------
-  const EMAILJS = {
-    serviceId: '', // ex: 'service_xxxxxxx'
-    templateId: '', // ex: 'template_xxxxxxx'
-    publicKey: '', // ex: 'xxxxxxxxxxxxxxxxx'
-  };
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/SEU_ID_AQUI';
 
   // -------------------------------------------------------------------------
   // Seletores de DOM
@@ -585,27 +581,33 @@
     const emailRemetente = dados.get('email');
     const mensagem = dados.get('mensagem');
 
-    const temEmailJS =
-      EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey;
+    const formData = new FormData(form);
 
-    if (temEmailJS && typeof emailjs !== 'undefined') {
-      emailjs
-        .sendForm(EMAILJS.serviceId, EMAILJS.templateId, form, EMAILJS.publicKey)
-        .then(() => {
-          msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
-          msgForm.className = 'form-msg sucesso';
-          form.reset();
+    if (FORMSPREE_ENDPOINT.includes('SEU_ID_AQUI')) {
+      // Simulação (Formspree não configurado)
+      msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi registrada. (Configure o endpoint do Formspree em js/script.js)`;
+      msgForm.className = 'form-msg sucesso';
+      form.reset();
+    } else {
+      fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        body: formData,
+        headers: { Accept: 'application/json' },
+      })
+        .then((resposta) => {
+          if (resposta.ok) {
+            msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
+            msgForm.className = 'form-msg sucesso';
+            form.reset();
+          } else {
+            throw new Error('Erro ao enviar');
+          }
         })
         .catch((erro) => {
-          console.error('Erro ao enviar e-mail:', erro);
+          console.error('Erro ao enviar formulário:', erro);
           msgForm.textContent = `Ocorreu um erro ao enviar sua mensagem. Tente novamente.`;
           msgForm.className = 'form-msg erro';
         });
-    } else {
-      // Simulação de envio (sem EmailJS configurado)
-      msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi registrada. (E-mail não enviado — configure o EmailJS em js/script.js)`;
-      msgForm.className = 'form-msg sucesso';
-      form.reset();
     }
 
     setTimeout(() => {
