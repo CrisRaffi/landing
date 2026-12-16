@@ -223,7 +223,7 @@
   // -------------------------------------------------------------------------
   // Configuração Formspree (preencha com seu endpoint em https://formspree.io/)
   // -------------------------------------------------------------------------
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/SEU_ID_AQUI';
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mjyroeal';
 
   // -------------------------------------------------------------------------
   // Seletores de DOM
@@ -234,6 +234,7 @@
   const menu = document.getElementById('nav-menu');
   const linksMenu = document.querySelectorAll('.nav-link');
   const btnTopo = document.getElementById('btn-top');
+  const scrollProgress = document.getElementById('scroll-progress');
   const carouselTrack = document.getElementById('carousel-track');
   const btnCarouselPrev = document.getElementById('carousel-prev');
   const btnCarouselNext = document.getElementById('carousel-next');
@@ -685,6 +686,12 @@
 
     if (btnTopo) {
       btnTopo.classList.toggle('visivel', y > 400);
+    }
+
+    if (scrollProgress) {
+      const alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+      const progresso = alturaTotal > 0 ? (y / alturaTotal) * 100 : 0;
+      scrollProgress.style.width = `${Math.min(progresso, 100)}%`;
     }
 
     atualizarLinkAtivo();
