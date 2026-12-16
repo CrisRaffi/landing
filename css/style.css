@@ -1071,7 +1071,7 @@ button {
 .competencias-wrapper {
   position: relative;
   overflow: hidden;
-  height: 220px;
+  height: 280px;
   mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
   -webkit-mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
   padding: var(--espaco-sm) 0;
@@ -1094,7 +1094,7 @@ button {
   background-color: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-lg);
-  padding: var(--espaco-lg);
+  padding: var(--espaco-xl);
   display: flex;
   flex-direction: column;
   gap: var(--espaco-sm);
