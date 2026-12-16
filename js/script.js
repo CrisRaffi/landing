@@ -335,7 +335,7 @@
       (p, i) => `
       <article class="carousel-card reveal" style="animation-delay: ${i * 0.08}s">
         <div class="projeto-imagem">
-          <span class="icone-placeholder" aria-hidden="true">${p.icone || '📦'}</span>
+          ${p.imagem ? `<img src="${escapeHtml(p.imagem)}" alt="Snapshot do projeto ${escapeHtml(p.nome)}" loading="lazy" />` : `<span class="icone-placeholder" aria-hidden="true">${p.icone || '📦'}</span>`}
           <div class="gradiente-brilho" aria-hidden="true"></div>
         </div>
         <span class="projeto-categoria">${escapeHtml(p.categoria)}</span>

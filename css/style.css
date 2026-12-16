@@ -3,14 +3,14 @@
    ========================================================================== */
 :root {
   /* Cores principais */
-  --cor-fundo: #0B0D12;
+  --cor-fundo: #0b0d12;
   --cor-fundo-secundario: #121620;
-  --cor-superficie: #191F2B;
-  --cor-texto-principal: #F1F3F6;
-  --cor-texto-secundario: #9BA4B5;
-  --cor-destaque: #3B82F6;
-  --cor-destaque-hover: #2563EB;
-  --cor-borda: #24303D;
+  --cor-superficie: #191f2b;
+  --cor-texto-principal: #f1f3f6;
+  --cor-texto-secundario: #9ba4b5;
+  --cor-destaque: #3b82f6;
+  --cor-destaque-hover: #2563eb;
+  --cor-borda: #24303d;
   --cor-borda-suave: rgba(241, 243, 246, 0.08);
 
   /* Tipografia */
@@ -34,7 +34,8 @@
 
   /* Sombras */
   --sombra-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
-  --sombra-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --sombra-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
   --sombra-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
 
   /* Transições */
@@ -47,13 +48,13 @@
 }
 
 /* Tema claro (opcional) */
-[data-tema="claro"] {
-  --cor-fundo: #F8FAFC;
-  --cor-fundo-secundario: #FFFFFF;
-  --cor-superficie: #F1F5F9;
-  --cor-texto-principal: #0F172A;
-  --cor-texto-secundario: #64748B;
-  --cor-borda: #CBD5E1;
+[data-tema='claro'] {
+  --cor-fundo: #f8fafc;
+  --cor-fundo-secundario: #ffffff;
+  --cor-superficie: #f1f5f9;
+  --cor-texto-principal: #0f172a;
+  --cor-texto-secundario: #64748b;
+  --cor-borda: #cbd5e1;
   --cor-borda-suave: rgba(15, 23, 42, 0.1);
 }
 
@@ -242,7 +243,9 @@ button {
   height: 36px;
   border-radius: var(--raio-md);
   color: var(--cor-texto-principal);
-  transition: background var(--transicao-rapida), color var(--transicao-rapida);
+  transition:
+    background var(--transicao-rapida),
+    color var(--transicao-rapida);
 }
 
 .nav-btn:hover {
@@ -250,12 +253,12 @@ button {
 }
 
 .theme-toggle .icon-moon,
-[data-tema="claro"] .theme-toggle .icon-sun {
+[data-tema='claro'] .theme-toggle .icon-sun {
   display: none;
 }
 
 .theme-toggle .icon-sun,
-[data-tema="claro"] .theme-toggle .icon-moon {
+[data-tema='claro'] .theme-toggle .icon-moon {
   display: block;
 }
 
@@ -331,7 +334,7 @@ button {
 
 .btn-primary {
   background-color: var(--cor-destaque);
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .btn-primary:hover {
@@ -405,7 +408,11 @@ button {
   height: 220px;
   border-radius: 50%;
   border: 2px solid var(--cor-borda);
-  background: radial-gradient(circle at 30% 30%, rgba(59, 130, 246, 0.15), transparent 50%);
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(59, 130, 246, 0.15),
+    transparent 50%
+  );
   display: flex;
   align-items: center;
   justify-content: center;
@@ -439,19 +446,34 @@ button {
   position: absolute;
   inset: -20px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.25) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.25) 0%,
+    transparent 70%
+  );
   opacity: 0;
   animation: pulsar 4s ease-in-out infinite;
 }
 
 @keyframes girar {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes pulsar {
-  0%, 100% { transform: scale(0.8); opacity: 0.4; }
-  50% { transform: scale(1.2); opacity: 0.7; }
+  0%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
 }
 
 .hero-network {
@@ -475,23 +497,91 @@ button {
 }
 
 /* Posições dos nós e linhas — rede abstrata */
-.node:nth-child(1) { top: 15%; left: 20%; }
-.node:nth-child(2) { top: 25%; left: 75%; }
-.node:nth-child(3) { top: 45%; left: 10%; }
-.node:nth-child(4) { top: 55%; left: 85%; }
-.node:nth-child(5) { top: 75%; left: 40%; }
-.node:nth-child(6) { top: 85%; left: 60%; }
+.node:nth-child(1) {
+  top: 15%;
+  left: 20%;
+}
+.node:nth-child(2) {
+  top: 25%;
+  left: 75%;
+}
+.node:nth-child(3) {
+  top: 45%;
+  left: 10%;
+}
+.node:nth-child(4) {
+  top: 55%;
+  left: 85%;
+}
+.node:nth-child(5) {
+  top: 75%;
+  left: 40%;
+}
+.node:nth-child(6) {
+  top: 85%;
+  left: 60%;
+}
 
-.line-1 { top: 20%; left: 10%; width: 60%; height: 1px; }
-.line-2 { top: 40%; left: 5%; width: 1px; height: 40%; }
-.line-3 { top: 60%; left: 30%; width: 50%; height: 1px; }
-.line-4 { top: 10%; left: 50%; width: 1px; height: 60%; }
-.line-5 { bottom: 15%; left: 20%; width: 40%; height: 1px; }
-.line-6 { top: 30%; left: 70%; width: 1px; height: 50%; }
-.line-7 { bottom: 25%; left: 60%; width: 30%; height: 1px; }
-.line-8 { top: 50%; left: 10%; width: 1px; height: 30%; }
-.line-9 { top: 70%; left: 50%; width: 1px; height: 40%; }
-.line-10 { bottom: 10%; left: 80%; width: 20%; height: 1px; }
+.line-1 {
+  top: 20%;
+  left: 10%;
+  width: 60%;
+  height: 1px;
+}
+.line-2 {
+  top: 40%;
+  left: 5%;
+  width: 1px;
+  height: 40%;
+}
+.line-3 {
+  top: 60%;
+  left: 30%;
+  width: 50%;
+  height: 1px;
+}
+.line-4 {
+  top: 10%;
+  left: 50%;
+  width: 1px;
+  height: 60%;
+}
+.line-5 {
+  bottom: 15%;
+  left: 20%;
+  width: 40%;
+  height: 1px;
+}
+.line-6 {
+  top: 30%;
+  left: 70%;
+  width: 1px;
+  height: 50%;
+}
+.line-7 {
+  bottom: 25%;
+  left: 60%;
+  width: 30%;
+  height: 1px;
+}
+.line-8 {
+  top: 50%;
+  left: 10%;
+  width: 1px;
+  height: 30%;
+}
+.line-9 {
+  top: 70%;
+  left: 50%;
+  width: 1px;
+  height: 40%;
+}
+.line-10 {
+  bottom: 10%;
+  left: 80%;
+  width: 20%;
+  height: 1px;
+}
 
 /* ==========================================================================
    Sobre
@@ -684,7 +774,11 @@ button {
    Atuação atual
    ========================================================================== */
 .atuacao-card {
-  background: linear-gradient(145deg, var(--cor-superficie), var(--cor-fundo-secundario));
+  background: linear-gradient(
+    145deg,
+    var(--cor-superficie),
+    var(--cor-fundo-secundario)
+  );
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-xl);
   padding: var(--espaco-xl);
@@ -764,7 +858,9 @@ button {
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-lg);
   padding: var(--espaco-md);
-  transition: transform var(--transicao-rapida), border-color var(--transicao-rapida);
+  transition:
+    transform var(--transicao-rapida),
+    border-color var(--transicao-rapida);
 }
 
 .area-card:hover {
@@ -835,7 +931,10 @@ button {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform var(--transicao-media), box-shadow var(--transicao-media), border-color var(--transicao-media);
+  transition:
+    transform var(--transicao-media),
+    box-shadow var(--transicao-media),
+    border-color var(--transicao-media);
   opacity: 0;
   transform: translateY(30px);
 }
@@ -855,7 +954,11 @@ button {
   position: relative;
   width: 100%;
   height: 150px;
-  background: linear-gradient(135deg, var(--cor-fundo-secundario), var(--cor-superficie));
+  background: linear-gradient(
+    135deg,
+    var(--cor-fundo-secundario),
+    var(--cor-superficie)
+  );
   border: 1px solid var(--cor-borda);
   display: flex;
   align-items: center;
@@ -885,7 +988,12 @@ button {
 .projeto-imagem .gradiente-brilho {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.06), transparent 40%, rgba(59, 130, 246, 0.06));
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.06),
+    transparent 40%,
+    rgba(59, 130, 246, 0.06)
+  );
   pointer-events: none;
 }
 
@@ -948,7 +1056,7 @@ button {
 
 .projeto-link:hover {
   background-color: var(--cor-destaque);
-  color: #FFFFFF;
+  color: #ffffff;
   border-color: var(--cor-destaque);
 }
 
@@ -975,7 +1083,7 @@ button {
 .carousel-btn:hover:not(:disabled) {
   background-color: var(--cor-destaque);
   border-color: var(--cor-destaque);
-  color: #FFFFFF;
+  color: #ffffff;
   transform: scale(1.08);
 }
 
@@ -1072,8 +1180,20 @@ button {
   position: relative;
   overflow: hidden;
   height: 280px;
-  mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 15%,
+    #000 85%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 15%,
+    #000 85%,
+    transparent
+  );
   padding: var(--espaco-sm) 0;
 }
 
@@ -1098,7 +1218,10 @@ button {
   display: flex;
   flex-direction: column;
   gap: var(--espaco-sm);
-  transition: transform var(--transicao-rapida), border-color var(--transicao-rapida), box-shadow var(--transicao-rapida);
+  transition:
+    transform var(--transicao-rapida),
+    border-color var(--transicao-rapida),
+    box-shadow var(--transicao-rapida);
 }
 
 .categoria-card:hover {
@@ -1145,8 +1268,12 @@ button {
 }
 
 @keyframes rodaCompetencias {
-  from { transform: translateY(0); }
-  to { transform: translateY(-50%); }
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
 }
 
 @media (max-width: 480px) {
@@ -1272,11 +1399,11 @@ button {
 }
 
 .form-msg.sucesso {
-  color: #34D399;
+  color: #34d399;
 }
 
 .form-msg.erro {
-  color: #F87171;
+  color: #f87171;
 }
 
 /* ==========================================================================
@@ -1321,7 +1448,7 @@ button {
   width: 44px;
   height: 44px;
   background-color: var(--cor-destaque);
-  color: #FFFFFF;
+  color: #ffffff;
   border-radius: var(--raio-md);
   opacity: 0;
   visibility: hidden;
@@ -1329,6 +1456,19 @@ button {
   transition: all var(--transicao-media);
   z-index: 90;
   box-shadow: var(--sombra-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 0;
+}
+
+.btn-top svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin: 0;
+  margin-top: -8px;
 }
 
 .btn-top.visivel {
@@ -1348,7 +1488,9 @@ button {
 .reveal {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity var(--transicao-media) ease, transform var(--transicao-media) ease;
+  transition:
+    opacity var(--transicao-media) ease,
+    transform var(--transicao-media) ease;
 }
 
 .reveal.visivel {
@@ -1576,8 +1718,20 @@ button {
 .marquee-wrapper {
   position: relative;
   overflow: hidden;
-  mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 20%,
+    #000 80%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 20%,
+    #000 80%,
+    transparent
+  );
   padding: var(--espaco-sm) 0;
 }
 
@@ -1624,7 +1778,9 @@ button {
   background-color: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-xl);
-  transition: transform var(--transicao-rapida), border-color var(--transicao-rapida);
+  transition:
+    transform var(--transicao-rapida),
+    border-color var(--transicao-rapida);
   white-space: normal;
   text-align: left;
 }
@@ -1660,7 +1816,13 @@ button {
 }
 
 .experiencia-empresa {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
   font-size: 1rem;
   font-weight: 700;
   color: var(--cor-texto-principal);
@@ -1668,7 +1830,13 @@ button {
 }
 
 .experiencia-cargo {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--cor-destaque);
@@ -1676,14 +1844,26 @@ button {
 }
 
 .experiencia-periodo {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
   font-size: 0.8rem;
   color: var(--cor-texto-secundario);
   margin: 0;
 }
 
 .experiencia-descricao {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
   font-size: 0.875rem;
   color: var(--cor-texto-secundario);
   line-height: 1.5;
@@ -1691,8 +1871,12 @@ button {
 }
 
 @keyframes rodaTags {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 @media (max-width: 480px) {
