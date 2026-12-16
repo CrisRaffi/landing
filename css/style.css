@@ -1891,6 +1891,10 @@ button {
 }
 
 @media (max-width: 480px) {
+  :root {
+    --transicao-media: 0.15s ease;
+    --transicao-lenta: 0.25s ease;
+  }
   .marquee-track {
     animation-duration: 20s;
   }
