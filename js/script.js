@@ -41,7 +41,7 @@
     {
       empresa: 'Rádio Pelotense',
       cargo: 'Suporte Técnico de Radiodifusão',
-      periodo: 'Anterior',
+      periodo: 'Atual',
       descricao:
         'Operações de áudio e vídeo, sistemas de transmissão e streaming, protocolos RTSP e SRT, OBS Studio e suporte a estúdios ao vivo.',
       icone: '📻',
@@ -689,7 +689,8 @@
     }
 
     if (scrollProgress) {
-      const alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+      const alturaTotal =
+        document.documentElement.scrollHeight - window.innerHeight;
       const progresso = alturaTotal > 0 ? (y / alturaTotal) * 100 : 0;
       scrollProgress.style.width = `${Math.min(progresso, 100)}%`;
     }
