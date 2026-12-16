@@ -215,9 +215,18 @@
   ];
 
   const CONTATO = {
-    email: '', // preencher com e-mail profissional
+    email: 'contato@cristianraffi.com.br',
     github: '', // preencher com usuário do GitHub
     linkedin: 'https://www.linkedin.com/in/cristian-raffi-cunha/',
+  };
+
+  // -------------------------------------------------------------------------
+  // Configuração EmailJS (preencha com seus dados em https://www.emailjs.com/)
+  // -------------------------------------------------------------------------
+  const EMAILJS = {
+    serviceId: '', // ex: 'service_xxxxxxx'
+    templateId: '', // ex: 'template_xxxxxxx'
+    publicKey: '', // ex: 'xxxxxxxxxxxxxxxxx'
   };
 
   // -------------------------------------------------------------------------
@@ -573,13 +582,31 @@
     const form = e.target;
     const dados = new FormData(form);
     const nome = dados.get('nome');
-    const email = dados.get('email');
+    const emailRemetente = dados.get('email');
     const mensagem = dados.get('mensagem');
 
-    // Simulação de envio (sem backend). Apenas exibe mensagem de sucesso.
-    msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi registrada.`;
-    msgForm.className = 'form-msg sucesso';
-    form.reset();
+    const temEmailJS =
+      EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey;
+
+    if (temEmailJS && typeof emailjs !== 'undefined') {
+      emailjs
+        .sendForm(EMAILJS.serviceId, EMAILJS.templateId, form, EMAILJS.publicKey)
+        .then(() => {
+          msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
+          msgForm.className = 'form-msg sucesso';
+          form.reset();
+        })
+        .catch((erro) => {
+          console.error('Erro ao enviar e-mail:', erro);
+          msgForm.textContent = `Ocorreu um erro ao enviar sua mensagem. Tente novamente.`;
+          msgForm.className = 'form-msg erro';
+        });
+    } else {
+      // Simulação de envio (sem EmailJS configurado)
+      msgForm.textContent = `Obrigado, ${nome}! Sua mensagem foi registrada. (E-mail não enviado — configure o EmailJS em js/script.js)`;
+      msgForm.className = 'form-msg sucesso';
+      form.reset();
+    }
 
     setTimeout(() => {
       msgForm.textContent = '';
